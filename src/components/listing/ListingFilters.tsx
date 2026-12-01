@@ -10,6 +10,7 @@ import type { PropertyType, TransactionType } from "@/data/listings";
 const CITIES: { slug: string; label: string }[] = [
   { slug: "turkey/alanya", label: "Alanya" },
   { slug: "turkey/gazipasa", label: "Gazipaşa" },
+  { slug: "turkey/kargicak", label: "Kargıcak" },
 ];
 
 export function ListingFilters() {

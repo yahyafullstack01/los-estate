@@ -2321,13 +2321,16 @@ export function getListingSlugs(): string[] {
 }
 
 /** City slugs this listing's `location` text belongs to, for city landing pages. */
-export type CitySlug = "gazipasa" | "alanya";
+export type CitySlug = "gazipasa" | "kargicak" | "alanya";
 
 /** Derives a canonical city slug from the free-text `location` field. */
 export function getListingCitySlug(listing: Listing): CitySlug {
   const normalized = listing.location.toLowerCase();
   if (normalized.includes("gazipaşa") || normalized.includes("gazipasa")) {
     return "gazipasa";
+  }
+  if (normalized.includes("kargıcak") || normalized.includes("kargicak")) {
+    return "kargicak";
   }
   return "alanya";
 }

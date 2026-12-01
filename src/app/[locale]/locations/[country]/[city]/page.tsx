@@ -18,6 +18,7 @@ type Props = {
 const CITY_DISPLAY_NAMES: Record<CitySlug, string> = {
   alanya: "Alanya",
   gazipasa: "Gazipaşa",
+  kargicak: "Kargıcak",
 };
 
 const COUNTRY_DISPLAY_NAMES: Record<string, string> = {
