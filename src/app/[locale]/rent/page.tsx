@@ -17,6 +17,8 @@ type Props = {
   params: Promise<{ locale: string }>;
   searchParams: Promise<{
     type?: string;
+    beds?: string;
+    rentPrice?: string;
     sort?: string;
   }>;
 };
@@ -34,7 +36,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function RentPage({ params, searchParams }: Props) {
   const { locale } = await params;
-  const { type, sort } = await searchParams;
+  const { type, beds, rentPrice, sort } = await searchParams;
   setRequestLocale(locale as Locale);
 
   const t = await getTranslations("listings");
@@ -43,6 +45,19 @@ export default async function RentPage({ params, searchParams }: Props) {
   const matched = listings.filter((l) => {
     if (l.transaction !== "rent") return false;
     if (type && l.type !== (type as PropertyType)) return false;
+    if (beds) {
+      const minBeds = Number(beds);
+      if (beds === "3") {
+        if (l.beds < 3) return false;
+      } else if (l.beds !== minBeds) {
+        return false;
+      }
+    }
+    if (rentPrice === "under1000" && l.price >= 1000) return false;
+    if (rentPrice === "1000-2000" && (l.price < 1000 || l.price > 2000)) {
+      return false;
+    }
+    if (rentPrice === "over2000" && l.price <= 2000) return false;
     return true;
   });
 

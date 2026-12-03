@@ -17,9 +17,14 @@ type Props = {
   params: Promise<{ locale: string }>;
   searchParams: Promise<{
     type?: string;
+    salePrice?: string;
+    citizenship?: string;
     sort?: string;
   }>;
 };
+
+/** EUR equivalent of the $400,000 Turkish citizenship-by-investment threshold. */
+const CITIZENSHIP_MIN_PRICE = 375000;
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { locale } = await params;
@@ -34,7 +39,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 
 export default async function BuyPage({ params, searchParams }: Props) {
   const { locale } = await params;
-  const { type, sort } = await searchParams;
+  const { type, salePrice, citizenship, sort } = await searchParams;
   setRequestLocale(locale as Locale);
 
   const t = await getTranslations("listings");
@@ -43,6 +48,17 @@ export default async function BuyPage({ params, searchParams }: Props) {
   const matched = listings.filter((l) => {
     if (l.transaction !== "sale") return false;
     if (type && l.type !== (type as PropertyType)) return false;
+    // Price 0 means "price on request" — never hide it behind a price filter.
+    if (l.price > 0) {
+      if (salePrice === "under300k" && l.price >= 300000) return false;
+      if (salePrice === "300-800k" && (l.price < 300000 || l.price > 800000)) {
+        return false;
+      }
+      if (salePrice === "over800k" && l.price <= 800000) return false;
+      if (citizenship === "1" && l.price < CITIZENSHIP_MIN_PRICE) return false;
+    } else if (citizenship === "1") {
+      return false;
+    }
     return true;
   });
 

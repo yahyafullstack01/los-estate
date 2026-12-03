@@ -29,6 +29,10 @@ export function ListingFilters({
 
   const transaction = searchParams.get("transaction") ?? "";
   const type = searchParams.get("type") ?? "";
+  const beds = searchParams.get("beds") ?? "";
+  const rentPrice = searchParams.get("rentPrice") ?? "";
+  const salePrice = searchParams.get("salePrice") ?? "";
+  const citizenship = searchParams.get("citizenship") ?? "";
   const sort = searchParams.get("sort") ?? "";
   const isPriceSort = sort === "price-asc" || sort === "price-desc";
   const dateSort = isPriceSort ? "" : sort;
@@ -54,8 +58,32 @@ export function ListingFilters({
   const types: { value: PropertyType | ""; label: string }[] = [
     { value: "", label: t("allTypes") },
     { value: "apartment", label: tTypes("apartment") },
-    { value: "hotel", label: tTypes("hotel") },
+    // No rental hotel inventory today — showing it on /rent would be a dead filter.
+    ...(mode === "rent"
+      ? []
+      : [{ value: "hotel" as const, label: tTypes("hotel") }]),
     { value: "house", label: tTypes("house") },
+  ];
+
+  const bedsOptions: { value: string; label: string }[] = [
+    { value: "", label: t("allBeds") },
+    { value: "1", label: "1+1" },
+    { value: "2", label: "2+1" },
+    { value: "3", label: "3+1" },
+  ];
+
+  const rentPriceOptions: { value: string; label: string }[] = [
+    { value: "", label: t("allBeds") },
+    { value: "under1000", label: t("rentPriceUnder1000") },
+    { value: "1000-2000", label: t("rentPrice1000to2000") },
+    { value: "over2000", label: t("rentPriceOver2000") },
+  ];
+
+  const salePriceOptions: { value: string; label: string }[] = [
+    { value: "", label: t("allBeds") },
+    { value: "under300k", label: t("salePriceUnder300k") },
+    { value: "300-800k", label: t("salePrice300to800k") },
+    { value: "over800k", label: t("salePriceOver800k") },
   ];
 
   return (
@@ -92,6 +120,63 @@ export function ListingFilters({
             ))}
           </div>
         </div>
+        {mode === "rent" && (
+          <div>
+            <p className="mb-2 text-xs text-muted">{t("filterBeds")}</p>
+            <div className="flex flex-wrap gap-2">
+              {bedsOptions.map((item) => (
+                <FilterChip
+                  key={item.value || "all-beds"}
+                  active={beds === item.value}
+                  onClick={() => update("beds", item.value)}
+                  label={item.label}
+                />
+              ))}
+            </div>
+          </div>
+        )}
+        {mode === "rent" && (
+          <div>
+            <p className="mb-2 text-xs text-muted">{t("filterRentPrice")}</p>
+            <div className="flex flex-wrap gap-2">
+              {rentPriceOptions.map((item) => (
+                <FilterChip
+                  key={item.value || "all-rent-price"}
+                  active={rentPrice === item.value}
+                  onClick={() => update("rentPrice", item.value)}
+                  label={item.label}
+                />
+              ))}
+            </div>
+          </div>
+        )}
+        {mode === "sale" && (
+          <div>
+            <p className="mb-2 text-xs text-muted">{t("filterSalePrice")}</p>
+            <div className="flex flex-wrap gap-2">
+              {salePriceOptions.map((item) => (
+                <FilterChip
+                  key={item.value || "all-sale-price"}
+                  active={salePrice === item.value}
+                  onClick={() => update("salePrice", item.value)}
+                  label={item.label}
+                />
+              ))}
+            </div>
+          </div>
+        )}
+        {mode === "sale" && (
+          <div>
+            <p className="mb-2 text-xs text-muted">{t("filterCitizenship")}</p>
+            <div className="flex flex-wrap gap-2">
+              <FilterChip
+                active={citizenship === "1"}
+                onClick={() => update("citizenship", citizenship === "1" ? "" : "1")}
+                label={t("citizenshipEligible")}
+              />
+            </div>
+          </div>
+        )}
         <div>
           <p className="mb-2 text-xs text-muted">{t("filterCity")}</p>
           <div className="flex flex-wrap gap-2">
