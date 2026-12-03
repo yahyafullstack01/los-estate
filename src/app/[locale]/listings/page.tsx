@@ -12,6 +12,7 @@ import { ListingFilters } from "@/components/listing/ListingFilters";
 import { PropertyGrid } from "@/components/listing/PropertyGrid";
 import { getPageAlternates } from "@/lib/seo";
 import type { Locale } from "@/i18n/routing";
+import { permanentRedirect } from "@/i18n/navigation";
 
 type Props = {
   params: Promise<{ locale: string }>;
@@ -37,6 +38,14 @@ export default async function ListingsPage({ params, searchParams }: Props) {
   const { locale } = await params;
   const { transaction, type, sort } = await searchParams;
   setRequestLocale(locale as Locale);
+
+  if (transaction === "rent" || transaction === "sale") {
+    const query: Record<string, string> = {};
+    if (type) query.type = type;
+    if (sort) query.sort = sort;
+    const pathname = transaction === "rent" ? "/rent" : "/buy";
+    permanentRedirect({ href: { pathname, query }, locale: locale as Locale });
+  }
 
   const t = await getTranslations("listings");
   const tMeta = await getTranslations({ locale, namespace: "metadata" });

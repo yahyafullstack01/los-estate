@@ -13,7 +13,13 @@ const CITIES: { slug: string; label: string }[] = [
   { slug: "turkey/kargicak", label: "Kargıcak" },
 ];
 
-export function ListingFilters() {
+export function ListingFilters({
+  mode = "all",
+}: {
+  /** "rent"/"sale" are used on the dedicated /rent and /buy pages, where the
+   * transaction is implied by the page itself and shouldn't be a filter. */
+  mode?: "all" | "rent" | "sale";
+}) {
   const t = useTranslations("listings");
   const tTypes = useTranslations("types");
   const tTx = useTranslations("transactions");
@@ -58,19 +64,21 @@ export function ListingFilters() {
         {t("filters")}
       </p>
       <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:gap-8">
-        <div>
-          <p className="mb-2 text-xs text-muted">{t("filterTransaction")}</p>
-          <div className="flex flex-wrap gap-2">
-            {transactions.map((item) => (
-              <FilterChip
-                key={item.value || "all-tx"}
-                active={transaction === item.value}
-                onClick={() => update("transaction", item.value)}
-                label={item.label}
-              />
-            ))}
+        {mode === "all" && (
+          <div>
+            <p className="mb-2 text-xs text-muted">{t("filterTransaction")}</p>
+            <div className="flex flex-wrap gap-2">
+              {transactions.map((item) => (
+                <FilterChip
+                  key={item.value || "all-tx"}
+                  active={transaction === item.value}
+                  onClick={() => update("transaction", item.value)}
+                  label={item.label}
+                />
+              ))}
+            </div>
           </div>
-        </div>
+        )}
         <div>
           <p className="mb-2 text-xs text-muted">{t("filterType")}</p>
           <div className="flex flex-wrap gap-2">

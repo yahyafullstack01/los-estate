@@ -12,6 +12,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const staticPaths = [
     "",
     "/listings",
+    "/rent",
+    "/buy",
     "/guides",
     "/for-owners",
     "/partners",

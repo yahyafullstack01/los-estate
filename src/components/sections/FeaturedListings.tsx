@@ -34,7 +34,7 @@ export async function FeaturedListings() {
           </h3>
           <PropertyGrid listings={saleListings} />
           <div className="mt-8 flex justify-center">
-            <Button href="/listings?transaction=sale" variant="secondary">
+            <Button href="/buy" variant="secondary">
               {t("viewAllSale")}
             </Button>
           </div>
@@ -46,7 +46,7 @@ export async function FeaturedListings() {
           </h3>
           <PropertyGrid listings={rentListings} />
           <div className="mt-8 flex justify-center">
-            <Button href="/listings?transaction=rent" variant="secondary">
+            <Button href="/rent" variant="secondary">
               {t("viewAllRent")}
             </Button>
           </div>

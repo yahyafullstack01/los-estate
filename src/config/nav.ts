@@ -1,7 +1,8 @@
 export const navLinks = [
   { href: "/", key: "home" },
   { href: "/#about", key: "about" },
-  { href: "/listings", key: "listings" },
+  { href: "/rent", key: "rent" },
+  { href: "/buy", key: "sale" },
   { href: "/guides", key: "guides" },
   { href: "/for-owners", key: "forOwners" },
   { href: "/partners", key: "partners" },
