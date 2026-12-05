@@ -2219,7 +2219,7 @@ export const listings: Listing[] = [
     slug: "develi-hotel-alanya",
     type: "hotel",
     transaction: "sale",
-    price: 4500000,
+    price: 5000000,
     currency: "EUR",
     country: "Turkey",
     location: "Alanya, Antalya, Turkey",
