@@ -1473,6 +1473,71 @@
         "Qualifies for Turkish citizenship by investment"
       ]
     },
+    "mimoza-oba-sale-1-1": {
+      "title": "Mimoza — Oba, 1+1 Sale",
+      "location": "Alanya, Oba, Turkey",
+      "description": "A vacant, move-in-ready 1+1 apartment in the Mimoza complex in Oba, Alanya — 150 m from the sea.\n\nArea: 50 m², located on the 2nd floor. The complex has an outdoor pool, a generator, and a 24/7 camera system for added security.\n\nOba is a quiet, established neighborhood close to the beach, with supermarkets, cafés, and bus routes into Alanya Center nearby.",
+      "note": "Price: €100,000. Apartment is empty and vacant — ready for immediate handover.",
+      "roomSpecsTitle": "Apartment details",
+      "roomSpecs": [
+        "1+1 — 50 m², 2nd floor",
+        "150 m to the sea",
+        "Vacant, ready to move in",
+        "Generator"
+      ],
+      "socialAmenitiesTitle": "Complex amenities",
+      "socialAmenities": [
+        "Outdoor pool",
+        "Generator",
+        "24/7 camera system",
+        "150 m to the sea",
+        "Oba, Alanya"
+      ]
+    },
+    "prive-cleopatra-sale-1-1": {
+      "title": "Prive Cleopatra — 1+1 Sale",
+      "location": "Alanya Cleopatra, Turkey",
+      "description": "A furnished 1+1 apartment for sale in the Prive complex, Saray district, Alanya — just 150 m from Cleopatra Beach.\n\nArea: 50 m², located on the 5th floor. The complex offers both a heated indoor pool and an outdoor pool, a children's pool, a fitness room, sauna, and Turkish hammam.\n\nSecurity is covered with a generator and a 24/7 camera system — a well-equipped, premium complex right by the beach.",
+      "note": "Price: €165,000. Apartment comes fully furnished.",
+      "roomSpecsTitle": "Apartment details",
+      "roomSpecs": [
+        "1+1 — 50 m², 5th floor",
+        "150 m to Cleopatra Beach",
+        "Furnished",
+        "Generator"
+      ],
+      "socialAmenitiesTitle": "Complex amenities",
+      "socialAmenities": [
+        "Heated indoor pool & outdoor pool",
+        "Children's pool",
+        "Fitness room",
+        "Sauna & Turkish hammam",
+        "Generator",
+        "24/7 camera system"
+      ]
+    },
+    "c-lounge-sale-1-1": {
+      "title": "C Lounge — Cleopatra, 1+1 Sale",
+      "location": "Alanya Cleopatra, Turkey",
+      "description": "A furnished 1+1 apartment for sale in the C Lounge complex, Saray district, Alanya — 350 m from Cleopatra Beach.\n\nArea: 60 m², located on the 3rd floor. The complex offers a heated indoor pool plus an outdoor pool, a children's pool, a fitness room, sauna, and Turkish hammam.\n\nSecurity is covered with a generator and a 24/7 camera system.",
+      "note": "Price: €155,000. Apartment comes fully furnished.",
+      "roomSpecsTitle": "Apartment details",
+      "roomSpecs": [
+        "1+1 — 60 m², 3rd floor",
+        "350 m to Cleopatra Beach",
+        "Furnished",
+        "Generator"
+      ],
+      "socialAmenitiesTitle": "Complex amenities",
+      "socialAmenities": [
+        "Heated indoor pool & outdoor pool",
+        "Children's pool",
+        "Fitness room",
+        "Sauna & Turkish hammam",
+        "Generator",
+        "24/7 camera system"
+      ]
+    },
     "alanya-sugozu-villa": {
       "title": "Alanya / Sugözü — Freistehende Villa",
       "location": "Alanya, Sugözü, Türkei",
