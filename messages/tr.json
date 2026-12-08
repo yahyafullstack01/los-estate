@@ -1538,6 +1538,49 @@
         "24/7 camera system"
       ]
     },
+    "kargicak-avocado-villa-4-2": {
+      "title": "Kargıcak Avocado Villas — 4+2",
+      "location": "Alanya, Kargıcak, Turkey",
+      "description": "A fully furnished 4+2 villa in the Avocado Villas project, Kargıcak, Alanya — built 2021–2022, equipped with everything needed for everyday life.\n\nTotal villa area: 280 m² on a 330 m² plot, spread across 3 living floors plus an open rooftop terrace of 75 m². 4 bathrooms, two entrance doors, two balconies, and panoramic views of the sea, the ever-green Taurus Mountains, and Alanya Castle.\n\nFinished to a high standard throughout: radiator heating, fitted kitchen with appliances, plumbing and bathroom cabinetry done, ceiling lighting, interior doors, laminate flooring in the bedrooms, and tile flooring in the living room, hallway, and kitchen.",
+      "note": "Price: €360,000. Furnished villa, ready to move in.",
+      "roomSpecsTitle": "Villa details",
+      "roomSpecs": [
+        "4+2 — 280 m² over 3 floors",
+        "330 m² plot, 75 m² rooftop terrace",
+        "4 bathrooms, two balconies, two entrances",
+        "Built 2021–2022, fully furnished"
+      ],
+      "socialAmenitiesTitle": "Views & finishes",
+      "socialAmenities": [
+        "Sea, Taurus Mountains & Alanya Castle views",
+        "Radiator heating",
+        "Fitted kitchen with appliances",
+        "Laminate flooring in bedrooms, tile elsewhere",
+        "Complex outdoor pool"
+      ]
+    },
+    "alanya-sea-castle-view-villa-4-1": {
+      "title": "Private 4+1 Luxury Villa — Uninterrupted Sea, Castle & Mountain View",
+      "location": "Alanya, Turkey",
+      "description": "A private 4+1 luxury villa with an uninterrupted panoramic view taking in the Mediterranean, all of Alanya, the historic Alanya Castle, and the striking Taurus Mountains.\n\n656 m² plot, 237 m² living area, 4 bedrooms and 1 salon, 3 bathrooms plus a separate guest WC, and a private garage. A 26 m² extra room with its own bathroom adds flexible space — home office, gym, or extra guest suite. Outside: a private swimming pool, a Mediterranean-style garden with palm trees, and wide sun terraces.\n\nFully furnished with quality furniture and appliances, underfloor heating throughout the lower floor and in the upper-floor bathrooms, a smart home system, security camera system, a solar power setup (currently inactive), a separate water tank, and a dedicated structure for a generator with the electrical infrastructure already in place.",
+      "note": "Price: €845,000. A Mediterranean lifestyle, privileged comfort, and a view that makes every day feel special.",
+      "roomSpecsTitle": "Villa details",
+      "roomSpecs": [
+        "4+1 — 237 m² living area on a 656 m² plot",
+        "3 bathrooms plus separate guest WC",
+        "26 m² extra room with its own bathroom",
+        "Private garage, fully furnished"
+      ],
+      "socialAmenitiesTitle": "Views & technology",
+      "socialAmenities": [
+        "Uninterrupted sea, Alanya Castle & Taurus Mountains view",
+        "Private pool & Mediterranean garden with palm trees",
+        "Underfloor heating & smart home system",
+        "Security camera system",
+        "Solar power system & separate water tank",
+        "Dedicated generator structure, wiring ready"
+      ]
+    },
     "alanya-sugozu-villa": {
       "title": "Alanya / Sugözü — Müstakil Villa",
       "location": "Alanya, Sugözü, Türkiye",
