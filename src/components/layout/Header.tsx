@@ -7,6 +7,7 @@ import { LangSwitcher } from "@/components/ui/LangSwitcher";
 import { ThemeToggle } from "@/components/ui/ThemeToggle";
 import { MobileNav } from "@/components/layout/MobileNav";
 import { Logo } from "@/components/layout/Logo";
+import { FavoritesHeaderLink } from "@/components/layout/FavoritesHeaderLink";
 import { cn } from "@/lib/utils";
 
 export function Header() {
@@ -48,6 +49,7 @@ export function Header() {
         </nav>
 
         <div className="flex items-center gap-2">
+          <FavoritesHeaderLink />
           <LangSwitcher />
           <ThemeToggle />
           <MobileNav />

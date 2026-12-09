@@ -101,7 +101,9 @@
     "rent": "For Rent",
     "viewAll": "View all",
     "viewAllSale": "View all for sale",
-    "viewAllRent": "View all for rent"
+    "viewAllRent": "View all for rent",
+    "thisWeek": "This Week's Picks",
+    "recentlyListed": "Recently Listed"
   },
   "stats": {
     "properties": "Properties",
@@ -2353,7 +2355,9 @@
     "closingSubtitle": "Send an inquiry — we will recommend turnkey management or guaranteed rental based on your apartment.",
     "contactCalloutEyebrow": "Property owner?",
     "contactCalloutTitle": "Turnkey management or guaranteed rental",
-    "contactCalloutText": "Select the option that fits you below, or read our full owner guide."
+    "contactCalloutText": "Select the option that fits you below, or read our full owner guide.",
+    "valuationCta": "Get a free valuation",
+    "valuationPrefill": "Hello LOS ESTATE, I'd like a free valuation for my property. Details:\n- Type (apartment/house/hotel):\n- Location:\n- Size (m²):\n- Bedrooms:\n- Condition:"
   },
   "guides": {
     "eyebrow": "Guides",
@@ -2390,5 +2394,14 @@
         "LOS ESTATE lists villas and houses for sale and long-term rent in Kargıcak — WhatsApp us for current availability and pricing."
       ]
     }
+  },
+  "favorites": {
+    "pageTitle": "My Favorites",
+    "pageSubtitle": "Properties you have saved for later.",
+    "empty": "You haven't saved any properties yet.",
+    "browseListings": "Browse properties",
+    "addToFavorites": "Save to favorites",
+    "removeFromFavorites": "Remove from favorites",
+    "navLabel": "Favorites"
   }
 }

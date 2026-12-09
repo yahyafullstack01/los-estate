@@ -5,6 +5,7 @@ import { useState, type MouseEvent, type ReactNode } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { Link } from "@/i18n/navigation";
 import { cn, listingImageAlt } from "@/lib/utils";
+import { FavoriteButton } from "@/components/listing/FavoriteButton";
 
 type Props = {
   slug: string;
@@ -41,6 +42,7 @@ export function PropertyCardMedia({ slug, title, images, badges }: Props) {
 
       <div className="pointer-events-none absolute inset-x-0 top-0 z-10 flex justify-between p-3">
         <div className="pointer-events-auto flex flex-wrap gap-2">{badges}</div>
+        <FavoriteButton slug={slug} />
       </div>
 
       {hasMany ? (

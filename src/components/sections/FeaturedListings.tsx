@@ -3,6 +3,7 @@ import { Link } from "@/i18n/navigation";
 import { listings, sortListingsNewestFirst } from "@/data/listings";
 import { PropertyGrid } from "@/components/listing/PropertyGrid";
 import { Button } from "@/components/ui/Button";
+import { pickForThisWeek } from "@/lib/utils";
 
 const HOME_FEATURED_LIMIT = 3;
 
@@ -14,6 +15,14 @@ export async function FeaturedListings() {
   const rentListings = sortListingsNewestFirst(
     listings.filter((l) => l.featured && l.transaction === "rent"),
   ).slice(0, HOME_FEATURED_LIMIT);
+  const thisWeekListings = pickForThisWeek(
+    listings.filter((l) => l.featured),
+    HOME_FEATURED_LIMIT
+  );
+  const recentListings = sortListingsNewestFirst(listings).slice(
+    0,
+    HOME_FEATURED_LIMIT
+  );
 
   return (
     <section className="bg-surface-muted/50 py-16 sm:py-20">
@@ -29,6 +38,20 @@ export async function FeaturedListings() {
         </div>
 
         <div className="mt-12">
+          <h3 className="mb-6 text-sm font-semibold uppercase tracking-wider text-brand-gold">
+            {t("thisWeek")}
+          </h3>
+          <PropertyGrid listings={thisWeekListings} />
+        </div>
+
+        <div className="mt-14">
+          <h3 className="mb-6 text-sm font-semibold uppercase tracking-wider text-brand-gold">
+            {t("recentlyListed")}
+          </h3>
+          <PropertyGrid listings={recentListings} />
+        </div>
+
+        <div className="mt-14">
           <h3 className="mb-6 text-sm font-semibold uppercase tracking-wider text-brand-gold">
             {t("sale")}
           </h3>

@@ -3,6 +3,7 @@ import { CheckCircle2, Shield, TrendingUp } from "lucide-react";
 import { Button } from "@/components/ui/Button";
 import { Link } from "@/i18n/navigation";
 import { PropertyManagementOptions } from "@/components/sections/PropertyManagementOptions";
+import { WhatsAppLink } from "@/components/contact/WhatsAppLink";
 
 const whyIcons = [Shield, TrendingUp, CheckCircle2];
 const steps = ["step1", "step2", "step3", "step4"] as const;
@@ -36,6 +37,12 @@ export async function ForOwnersContent() {
           <Button href="/contact?interest=guaranteed#inquiry" variant="secondary" size="lg">
             {t("options.guaranteed.cta")}
           </Button>
+          <WhatsAppLink
+            label={t("valuationCta")}
+            prefill={t("valuationPrefill")}
+            size="lg"
+            className="rounded-lg"
+          />
         </div>
       </section>
 

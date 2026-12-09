@@ -101,7 +101,9 @@
     "rent": "À louer",
     "viewAll": "Voir tout",
     "viewAllSale": "Voir toutes les ventes",
-    "viewAllRent": "Voir toutes les locations"
+    "viewAllRent": "Voir toutes les locations",
+    "thisWeek": "Sélection de la semaine",
+    "recentlyListed": "Récemment ajoutés"
   },
   "stats": {
     "properties": "Biens",
@@ -2353,7 +2355,9 @@
     "closingSubtitle": "Envoyez une demande — nous recommanderons le modèle adapté à votre appartement.",
     "contactCalloutEyebrow": "Propriétaire ?",
     "contactCalloutTitle": "Gestion clé en main ou location garantie",
-    "contactCalloutText": "Sélectionnez l'option ci-dessous ou consultez notre guide complet pour propriétaires."
+    "contactCalloutText": "Sélectionnez l'option ci-dessous ou consultez notre guide complet pour propriétaires.",
+    "valuationCta": "Obtenir une estimation gratuite",
+    "valuationPrefill": "Bonjour LOS ESTATE, je souhaite une estimation gratuite de mon bien. Détails :\n- Type (appartement/maison/hôtel) :\n- Emplacement :\n- Surface (m²) :\n- Chambres :\n- État :"
   },
   "guides": {
     "eyebrow": "Guides",
@@ -2390,5 +2394,14 @@
         "LOS ESTATE propose des villas et maisons à vendre et à louer à long terme à Kargıcak — contactez-nous sur WhatsApp pour les disponibilités et tarifs actuels."
       ]
     }
+  },
+  "favorites": {
+    "pageTitle": "Mes favoris",
+    "pageSubtitle": "Biens que vous avez enregistrés.",
+    "empty": "Vous n'avez encore enregistré aucun bien.",
+    "browseListings": "Parcourir les biens",
+    "addToFavorites": "Ajouter aux favoris",
+    "removeFromFavorites": "Retirer des favoris",
+    "navLabel": "Favoris"
   }
 }

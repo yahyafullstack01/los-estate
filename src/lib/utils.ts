@@ -19,6 +19,39 @@ export function cn(...classes: (string | false | undefined | null)[]): string {
   return classes.filter(Boolean).join(" ");
 }
 
+/** Simple string hash (djb2) — deterministic, no external deps. */
+function hashString(value: string): number {
+  let hash = 5381;
+  for (let i = 0; i < value.length; i++) {
+    hash = (hash * 33) ^ value.charCodeAt(i);
+  }
+  return hash >>> 0;
+}
+
+/** ISO-ish week identifier, stable for a given calendar week (changes every Monday). */
+function currentWeekSeed(): string {
+  const now = new Date();
+  const start = new Date(now.getFullYear(), 0, 1);
+  const days = Math.floor((now.getTime() - start.getTime()) / 86400000);
+  const week = Math.ceil((days + start.getDay() + 1) / 7);
+  return `${now.getFullYear()}-w${week}`;
+}
+
+/**
+ * Deterministically picks `count` items, rotating to a different subset each
+ * calendar week — no real analytics behind it, just an even, repeatable
+ * rotation so the same items don't sit in "this week's picks" forever.
+ */
+export function pickForThisWeek<T extends { id: string }>(
+  items: T[],
+  count: number
+): T[] {
+  const seed = currentWeekSeed();
+  return [...items]
+    .sort((a, b) => hashString(`${seed}:${a.id}`) - hashString(`${seed}:${b.id}`))
+    .slice(0, count);
+}
+
 /** Extract apartment layout (1+1, Duplex 2+1, …) from a listing title for card display. */
 export function splitListingTitle(title: string): {
   name: string;

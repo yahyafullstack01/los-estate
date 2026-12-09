@@ -101,7 +101,9 @@
     "rent": "Do wynajęcia",
     "viewAll": "Zobacz wszystkie",
     "viewAllSale": "Wszystkie na sprzedaż",
-    "viewAllRent": "Wszystkie na wynajem"
+    "viewAllRent": "Wszystkie na wynajem",
+    "thisWeek": "Wybór tygodnia",
+    "recentlyListed": "Niedawno dodane"
   },
   "stats": {
     "properties": "Nieruchomości",
@@ -2353,7 +2355,9 @@
     "closingSubtitle": "Wyślij zapytanie — dobierzemy najlepszy model dla Twojego mieszkania.",
     "contactCalloutEyebrow": "Właściciel nieruchomości?",
     "contactCalloutTitle": "Pod klucz lub gwarantowany najem",
-    "contactCalloutText": "Wybierz opcję poniżej lub przeczytaj pełny przewodnik dla właścicieli."
+    "contactCalloutText": "Wybierz opcję poniżej lub przeczytaj pełny przewodnik dla właścicieli.",
+    "valuationCta": "Bezpłatna wycena nieruchomości",
+    "valuationPrefill": "Dzień dobry LOS ESTATE, chciał(a)bym otrzymać bezpłatną wycenę mojej nieruchomości. Szczegóły:\n- Typ (mieszkanie/dom/hotel):\n- Lokalizacja:\n- Powierzchnia (m²):\n- Liczba sypialni:\n- Stan:"
   },
   "guides": {
     "eyebrow": "Przewodniki",
@@ -2390,5 +2394,14 @@
         "LOS ESTATE oferuje wille i domy na sprzedaż i długoterminowy wynajem w Kargıcak — skontaktuj się z nami na WhatsApp, aby poznać aktualną dostępność i ceny."
       ]
     }
+  },
+  "favorites": {
+    "pageTitle": "Ulubione",
+    "pageSubtitle": "Zapisane nieruchomości.",
+    "empty": "Nie zapisałeś jeszcze żadnej nieruchomości.",
+    "browseListings": "Przeglądaj nieruchomości",
+    "addToFavorites": "Dodaj do ulubionych",
+    "removeFromFavorites": "Usuń z ulubionych",
+    "navLabel": "Ulubione"
   }
 }

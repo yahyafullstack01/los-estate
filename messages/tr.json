@@ -101,7 +101,9 @@
     "rent": "Kiralık",
     "viewAll": "Tümünü gör",
     "viewAllSale": "Tüm satılıkları gör",
-    "viewAllRent": "Tüm kiralıkları gör"
+    "viewAllRent": "Tüm kiralıkları gör",
+    "thisWeek": "Haftanın Seçkisi",
+    "recentlyListed": "Yeni Eklenenler"
   },
   "stats": {
     "properties": "Gayrimenkul",
@@ -2353,7 +2355,9 @@
     "closingSubtitle": "Talep gönderin — dairenize göre en uygun modeli önerelim.",
     "contactCalloutEyebrow": "Mülk sahibi misiniz?",
     "contactCalloutTitle": "Anahtar teslim veya garantili kira",
-    "contactCalloutText": "Aşağıdan size uygun seçeneği işaretleyin veya tam rehberimizi okuyun."
+    "contactCalloutText": "Aşağıdan size uygun seçeneği işaretleyin veya tam rehberimizi okuyun.",
+    "valuationCta": "Ücretsiz değerleme alın",
+    "valuationPrefill": "Merhaba LOS ESTATE, mülküm için ücretsiz değerleme almak istiyorum. Detaylar:\n- Tür (daire/ev/otel):\n- Konum:\n- Alan (m²):\n- Yatak odası sayısı:\n- Durum:"
   },
   "guides": {
     "eyebrow": "Rehberler",
@@ -2390,5 +2394,14 @@
         "LOS ESTATE, Kargıcak'ta satılık ve uzun dönem kiralık villa ve ev ilanları sunmaktadır — güncel müsaitlik ve fiyatlar için WhatsApp'tan bize ulaşın."
       ]
     }
+  },
+  "favorites": {
+    "pageTitle": "Favorilerim",
+    "pageSubtitle": "Kaydettiğiniz ilanlar.",
+    "empty": "Henüz kaydedilmiş bir ilan yok.",
+    "browseListings": "İlanlara göz atın",
+    "addToFavorites": "Favorilere ekle",
+    "removeFromFavorites": "Favorilerden çıkar",
+    "navLabel": "Favoriler"
   }
 }

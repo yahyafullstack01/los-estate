@@ -1,6 +1,7 @@
 import { getTranslations } from "next-intl/server";
 import { Button } from "@/components/ui/Button";
 import { PropertyManagementOptions } from "@/components/sections/PropertyManagementOptions";
+import { WhatsAppLink } from "@/components/contact/WhatsAppLink";
 
 export async function PropertyManagementTeaser() {
   const t = await getTranslations("propertyManagement");
@@ -28,9 +29,17 @@ export async function PropertyManagementTeaser() {
         </div>
 
         <div className="mt-10 flex flex-col items-center gap-4 text-center">
-          <Button href="/for-owners" size="lg">
-            {t("learnMore")}
-          </Button>
+          <div className="flex flex-wrap items-center justify-center gap-3">
+            <Button href="/for-owners" size="lg">
+              {t("learnMore")}
+            </Button>
+            <WhatsAppLink
+              label={t("valuationCta")}
+              prefill={t("valuationPrefill")}
+              size="lg"
+              className="rounded-lg"
+            />
+          </div>
           <p className="max-w-md text-sm text-muted">{t("ctaNote")}</p>
         </div>
       </div>
