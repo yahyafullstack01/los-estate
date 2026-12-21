@@ -4,6 +4,7 @@ import { useEffect, useState } from "react";
 import { useTranslations } from "next-intl";
 import { Button } from "@/components/ui/Button";
 import { cn } from "@/lib/utils";
+import { trackLeadEvent } from "@/lib/gtag";
 import type { ListingInquiryContext } from "@/lib/property-i18n";
 
 interface ContactFormProps {
@@ -138,6 +139,10 @@ export function ContactForm({ listing, defaultInterest }: ContactFormProps) {
       }
 
       setStatus("success");
+      trackLeadEvent("contact_form_submit", {
+        interest,
+        propertySlug: listing?.slug,
+      });
       form.reset();
     } catch {
       setStatus("error");

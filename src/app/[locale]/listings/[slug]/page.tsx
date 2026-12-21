@@ -13,6 +13,7 @@ import { ContactForm } from "@/components/sections/ContactForm";
 import { PropertyGallery } from "@/components/listing/PropertyGallery";
 import { PropertyMap } from "@/components/listing/PropertyMap";
 import { AdvisorCard } from "@/components/listing/AdvisorCard";
+import { StickyInquiryBar } from "@/components/listing/StickyInquiryBar";
 import { PropertyJsonLd } from "@/components/listing/PropertyJsonLd";
 import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 import { formatPrice, splitListingTitle } from "@/lib/utils";
@@ -130,7 +131,13 @@ export default async function PropertyDetailPage({ params }: Props) {
   return (
     <>
       <PropertyJsonLd listing={listing} />
-      <div className="mx-auto max-w-7xl px-4 py-8 sm:px-6 lg:px-8">
+      <StickyInquiryBar
+        priceLabel={priceLabel}
+        whatsappLabel={t("listings.whatsapp")}
+        whatsappPrefill={whatsappPrefill}
+        inquireLabel={t("listings.inquire")}
+      />
+      <div className="mx-auto max-w-7xl px-4 py-8 pb-20 sm:px-6 sm:pb-8 lg:px-8">
         <Breadcrumbs
           items={[
             { label: t("nav.home"), href: "/" },

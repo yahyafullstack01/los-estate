@@ -14,6 +14,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "/listings",
     "/rent",
     "/buy",
+    "/locations",
     "/guides",
     "/for-owners",
     "/partners",

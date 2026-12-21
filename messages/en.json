@@ -19,7 +19,9 @@
     "forOwnersTitle": "Property Management in Alanya for Owners",
     "forOwnersDescription": "Turnkey property management or guaranteed rental for your apartment in Alanya, Turkey. Stable income, guest handling and maintenance — LOS ESTATE manages everything.",
     "guidesTitle": "Alanya Rent & Buy Guides — Winter Stay, BestHome",
-    "guidesDescription": "Guides to renting and buying in Alanya, winter monthly stays, BestHome 36 vs 37, and long-term apartments. Expert tips from LOS ESTATE."
+    "guidesDescription": "Guides to renting and buying in Alanya, winter monthly stays, BestHome 36 vs 37, and long-term apartments. Expert tips from LOS ESTATE.",
+    "locationsTitle": "Property Locations in Alanya, Turkey | LOS ESTATE",
+    "locationsDescription": "Browse apartments, villas and hotels by area in Alanya, Turkey — Alanya center, Gazipaşa and Kargıcak. Prices, photos and WhatsApp support from LOS ESTATE."
   },
   "nav": {
     "home": "Home",
@@ -30,7 +32,8 @@
     "rent": "For Rent",
     "partners": "For Partners",
     "forOwners": "For Owners",
-    "guides": "Guides"
+    "guides": "Guides",
+    "locations": "Locations"
   },
   "hero": {
     "title": "Apartments & Hotels for Sale and Rent in Alanya, Turkey",
@@ -175,7 +178,8 @@
     "advisorEmail": "Email",
     "advisorBlurb": "International real estate specialists in Turkey, Poland, and Spain — full-cycle support from first inquiry to closing.",
     "whatsappPrefill": "Hello LOS ESTATE, I'm interested in: {title}\n{url}",
-    "contactUs": "Contact us"
+    "contactUs": "Contact us",
+    "cityPropertyCount": "{count} properties"
   },
   "types": {
     "apartment": "Apartment",

@@ -19,7 +19,9 @@
     "forOwnersTitle": "Zarządzanie nieruchomościami w Alanyi dla właścicieli",
     "forOwnersDescription": "Zarządzanie pod klucz lub gwarantowany wynajem Twojego apartamentu w Alanyi. Stabilny dochód, goście i utrzymanie — LOS ESTATE zajmuje się wszystkim.",
     "guidesTitle": "Przewodniki po nieruchomościach w Alanyi — wynajem, zakup, zima",
-    "guidesDescription": "Przewodniki o wynajmie i zakupie mieszkań w Alanyi, BestHome 36 vs 37 oraz zimowym wynajmie miesięcznym. Porady LOS ESTATE i WhatsApp."
+    "guidesDescription": "Przewodniki o wynajmie i zakupie mieszkań w Alanyi, BestHome 36 vs 37 oraz zimowym wynajmie miesięcznym. Porady LOS ESTATE i WhatsApp.",
+    "locationsTitle": "Lokalizacje nieruchomości w Alanyi, Turcja | LOS ESTATE",
+    "locationsDescription": "Mieszkania, wille i hotele według lokalizacji w Alanyi, Turcja — centrum Alanyi, Gazipaşa i Kargıcak. Ceny, zdjęcia i wsparcie WhatsApp od LOS ESTATE."
   },
   "nav": {
     "home": "Strona główna",
@@ -30,7 +32,8 @@
     "rent": "Do wynajęcia",
     "partners": "Dla partnerów",
     "forOwners": "Dla właścicieli",
-    "guides": "Przewodniki"
+    "guides": "Przewodniki",
+    "locations": "Lokalizacje"
   },
   "hero": {
     "title": "Apartamenty i hotele na sprzedaż i wynajem w Alanyi, Turcja",
@@ -175,7 +178,8 @@
     "advisorEmail": "E-mail",
     "advisorBlurb": "Międzynarodowi specjaliści od nieruchomości w Turcji, Polsce i Hiszpanii — pełne wsparcie od pierwszego zapytania aż po finalizację transakcji.",
     "whatsappPrefill": "Witam LOS ESTATE, interesuje mnie: {title}\n{url}",
-    "contactUs": "Kontakt"
+    "contactUs": "Kontakt",
+    "cityPropertyCount": "{count} nieruchomości"
   },
   "types": {
     "apartment": "Apartament",

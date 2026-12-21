@@ -1,6 +1,9 @@
+"use client";
+
 import { MessageCircle } from "lucide-react";
 import { cn } from "@/lib/utils";
 import { whatsappHref } from "@/lib/whatsapp";
+import { trackLeadEvent } from "@/lib/gtag";
 
 type Props = {
   label: string;
@@ -8,6 +11,7 @@ type Props = {
   className?: string;
   size?: "sm" | "md" | "lg";
   showIcon?: boolean;
+  trackLabel?: string;
 };
 
 const sizes = {
@@ -22,12 +26,16 @@ export function WhatsAppLink({
   className,
   size = "md",
   showIcon = true,
+  trackLabel,
 }: Props) {
   return (
     <a
       href={whatsappHref(prefill)}
       target="_blank"
       rel="noopener noreferrer"
+      onClick={() =>
+        trackLeadEvent("whatsapp_click", { source: trackLabel ?? label })
+      }
       className={cn(
         "inline-flex items-center justify-center rounded-lg bg-[#25D366] font-semibold text-white transition-colors hover:bg-[#1ebe57] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#25D366] focus-visible:ring-offset-2 focus-visible:ring-offset-background",
         sizes[size],

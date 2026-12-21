@@ -5,24 +5,17 @@ import {
   sortListingsNewestFirst,
   getListingCountryCityParams,
   getListingsByCountryCity,
+  CITY_DISPLAY_NAMES,
+  COUNTRY_DISPLAY_NAMES,
   type CitySlug,
 } from "@/data/listings";
 import { PropertyGrid } from "@/components/listing/PropertyGrid";
+import { Breadcrumbs } from "@/components/seo/Breadcrumbs";
 import { getPageAlternates } from "@/lib/seo";
 import { routing, type Locale } from "@/i18n/routing";
 
 type Props = {
   params: Promise<{ locale: string; country: string; city: string }>;
-};
-
-const CITY_DISPLAY_NAMES: Record<CitySlug, string> = {
-  alanya: "Alanya",
-  gazipasa: "Gazipaşa",
-  kargicak: "Kargıcak",
-};
-
-const COUNTRY_DISPLAY_NAMES: Record<string, string> = {
-  turkey: "Turkey",
 };
 
 export function generateStaticParams() {
@@ -67,12 +60,21 @@ export default async function CityListingsPage({ params }: Props) {
   if (listings.length === 0) notFound();
 
   const t = await getTranslations("listings");
+  const tNav = await getTranslations("nav");
   const tIntro = await getTranslations("locationIntros");
   const paragraphs = tIntro.raw(`${city}.paragraphs`) as string[];
 
   return (
     <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
-      <div className="max-w-2xl">
+      <Breadcrumbs
+        items={[
+          { label: tNav("home"), href: "/" },
+          { label: tNav("locations"), href: "/locations" },
+          { label: cityName },
+        ]}
+      />
+
+      <div className="mt-6 max-w-2xl">
         <h1 className="font-serif text-4xl">
           {t("cityTitle", { city: cityName })}
         </h1>

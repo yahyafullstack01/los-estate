@@ -2501,3 +2501,14 @@ export function getListingsByCountryCity(
     (l) => slugify(l.country) === country && getListingCitySlug(l) === city
   );
 }
+
+/** Display names for location pages — single source of truth, shared by the city page and the locations index. */
+export const CITY_DISPLAY_NAMES: Record<CitySlug, string> = {
+  alanya: "Alanya",
+  gazipasa: "Gazipaşa",
+  kargicak: "Kargıcak",
+};
+
+export const COUNTRY_DISPLAY_NAMES: Record<string, string> = {
+  turkey: "Turkey",
+};

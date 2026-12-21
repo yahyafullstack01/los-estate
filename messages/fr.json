@@ -19,7 +19,9 @@
     "forOwnersTitle": "Gestion immobilière à Alanya pour propriétaires",
     "forOwnersDescription": "Gestion clé en main ou location garantie pour votre appartement à Alanya. Revenu stable, voyageurs et entretien — LOS ESTATE s'occupe de tout.",
     "guidesTitle": "Guides immobilier Alanya — location, achat, hiver",
-    "guidesDescription": "Guides sur la location et l’achat à Alanya, BestHome 36 vs 37 et location mensuelle d’hiver. Conseils LOS ESTATE et WhatsApp."
+    "guidesDescription": "Guides sur la location et l’achat à Alanya, BestHome 36 vs 37 et location mensuelle d’hiver. Conseils LOS ESTATE et WhatsApp.",
+    "locationsTitle": "Emplacements immobiliers à Alanya, Turquie | LOS ESTATE",
+    "locationsDescription": "Appartements, villas et hôtels par quartier à Alanya, Turquie — centre d'Alanya, Gazipaşa et Kargıcak. Prix, photos et support WhatsApp de LOS ESTATE."
   },
   "nav": {
     "home": "Accueil",
@@ -30,7 +32,8 @@
     "rent": "À louer",
     "partners": "Pour les partenaires",
     "forOwners": "Pour propriétaires",
-    "guides": "Guides"
+    "guides": "Guides",
+    "locations": "Emplacements"
   },
   "hero": {
     "title": "Appartements et hôtels à vendre et à louer à Alanya, Turquie",
@@ -175,7 +178,8 @@
     "advisorEmail": "E-mail",
     "advisorBlurb": "Spécialistes en immobilier international en Turquie, Pologne et Espagne — accompagnement complet, de la première demande jusqu'à la signature.",
     "whatsappPrefill": "Bonjour LOS ESTATE, je suis intéressé(e) par : {title}\n{url}",
-    "contactUs": "Contact"
+    "contactUs": "Contact",
+    "cityPropertyCount": "{count} biens"
   },
   "types": {
     "apartment": "Appartement",

@@ -19,7 +19,9 @@
     "forOwnersTitle": "Immobilienverwaltung in Alanya für Eigentümer",
     "forOwnersDescription": "Schlüsselfertige Verwaltung oder garantierte Miete für Ihre Wohnung in Alanya. Stabiles Einkommen, Gäste und Wartung — LOS ESTATE übernimmt alles.",
     "guidesTitle": "Immobilien-Ratgeber Alanya — Mieten, Kaufen, Winter",
-    "guidesDescription": "Ratgeber zu Miete und Kauf in Alanya, BestHome 36 vs 37 und Winter-Monatsmiete. Tipps von LOS ESTATE mit WhatsApp-Support."
+    "guidesDescription": "Ratgeber zu Miete und Kauf in Alanya, BestHome 36 vs 37 und Winter-Monatsmiete. Tipps von LOS ESTATE mit WhatsApp-Support.",
+    "locationsTitle": "Immobilien-Standorte in Alanya, Türkei | LOS ESTATE",
+    "locationsDescription": "Wohnungen, Villen und Hotels nach Lage in Alanya, Türkei — Alanya Zentrum, Gazipaşa und Kargıcak. Preise, Fotos und WhatsApp-Support von LOS ESTATE."
   },
   "nav": {
     "home": "Startseite",
@@ -30,7 +32,8 @@
     "rent": "Zur Miete",
     "partners": "Für Partner",
     "forOwners": "Für Eigentümer",
-    "guides": "Ratgeber"
+    "guides": "Ratgeber",
+    "locations": "Standorte"
   },
   "hero": {
     "title": "Wohnungen & Hotels zum Kauf und zur Miete in Alanya, Türkei",
@@ -175,7 +178,8 @@
     "advisorEmail": "E-Mail",
     "advisorBlurb": "Internationale Immobilienspezialisten in der Türkei, Polen und Spanien — Full-Service-Betreuung von der ersten Anfrage bis zum Abschluss.",
     "whatsappPrefill": "Hallo LOS ESTATE, ich interessiere mich für: {title}\n{url}",
-    "contactUs": "Kontakt"
+    "contactUs": "Kontakt",
+    "cityPropertyCount": "{count} Immobilien"
   },
   "types": {
     "apartment": "Apartment",

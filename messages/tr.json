@@ -19,7 +19,9 @@
     "forOwnersTitle": "Alanya'da Ev Sahipleri için Mülk Yönetimi",
     "forOwnersDescription": "Alanya'daki daireniz için anahtar teslim yönetim veya garantili kira. Stabil gelir, misafir ve bakım — her şeyi LOS ESTATE yönetir.",
     "guidesTitle": "Alanya emlak rehberleri — kiralama, satın alma, kış",
-    "guidesDescription": "Alanya’da kiralama ve satın alma, BestHome 36 vs 37 ve kış aylık kira rehberleri. LOS ESTATE ipuçları ve WhatsApp desteği."
+    "guidesDescription": "Alanya’da kiralama ve satın alma, BestHome 36 vs 37 ve kış aylık kira rehberleri. LOS ESTATE ipuçları ve WhatsApp desteği.",
+    "locationsTitle": "Alanya, Türkiye'de Emlak Bölgeleri | LOS ESTATE",
+    "locationsDescription": "Alanya, Türkiye'de bölgeye göre daire, villa ve otel — Alanya merkez, Gazipaşa ve Kargıcak. Fiyatlar, fotoğraflar ve LOS ESTATE'ten WhatsApp desteği."
   },
   "nav": {
     "home": "Ana sayfa",
@@ -30,7 +32,8 @@
     "rent": "Kiralık",
     "partners": "Ortaklar için",
     "forOwners": "Mülk sahipleri",
-    "guides": "Rehberler"
+    "guides": "Rehberler",
+    "locations": "Bölgeler"
   },
   "hero": {
     "title": "Alanya, Türkiye'de Satılık ve Kiralık Daireler & Oteller",
@@ -175,7 +178,8 @@
     "advisorEmail": "E-posta",
     "advisorBlurb": "Türkiye, Polonya ve İspanya'da uluslararası gayrimenkul uzmanları — ilk talepten satışın tamamlanmasına kadar tam destek.",
     "whatsappPrefill": "Merhaba LOS ESTATE, bununla ilgileniyorum: {title}\n{url}",
-    "contactUs": "İletişim"
+    "contactUs": "İletişim",
+    "cityPropertyCount": "{count} ilan"
   },
   "types": {
     "apartment": "Daire",

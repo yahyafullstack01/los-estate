@@ -40,6 +40,14 @@ export async function Footer() {
               </li>
               <li>
                 <Link
+                  href="/locations"
+                  className="text-sm text-muted hover:text-foreground"
+                >
+                  {nav("locations")}
+                </Link>
+              </li>
+              <li>
+                <Link
                   href="/guides"
                   className="text-sm text-muted hover:text-foreground"
                 >
