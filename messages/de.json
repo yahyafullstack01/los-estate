@@ -2407,5 +2407,33 @@
     "addToFavorites": "Zu Favoriten hinzufügen",
     "removeFromFavorites": "Aus Favoriten entfernen",
     "navLabel": "Favoriten"
+  },
+  "homeFaq": {
+    "eyebrow": "FAQ",
+    "title": "Immobilien in Alanya kaufen — häufig gestellte Fragen",
+    "foreigners": {
+      "question": "Können Ausländer in Alanya, Türkei, eine Immobilie kaufen?",
+      "answer": "Ja — Staatsangehörige der meisten Länder können in der Türkei, auch in Alanya, Immobilien als Eigentum erwerben. LOS ESTATE übernimmt die Formalitäten und vermittelt einen Anwalt, der die Berechtigung für Ihre Staatsangehörigkeit prüft."
+    },
+    "prices": {
+      "question": "Wie viel kostet eine Wohnung in Alanya?",
+      "answer": "Die Preise variieren je nach Lage und Immobilientyp — Studios und 1+1-Wohnungen in BestHome und Kargıcak beginnen in unterschiedlichen Preisklassen, Villen und Hotels kosten mehr. Durchsuchen Sie unsere aktuellen Angebote mit echten Preisen und Fotos oder schreiben Sie uns auf WhatsApp für Optionen in Ihrem Budget."
+    },
+    "investment": {
+      "question": "Ist der Kauf einer Immobilie in Alanya eine gute Investition?",
+      "answer": "Alanya ist einer der aktivsten Märkte der Türkei für ausländische Käufer, mit hoher Mietnachfrage durch Winter- und Sommergäste. Die Rendite hängt von Lage, Immobilientyp und Verwaltung ab — unser Verwaltungsteam kann die erwartete Mieteinnahme für ein konkretes Objekt einschätzen."
+    },
+    "citizenship": {
+      "question": "Kann ich durch einen Immobilienkauf die türkische Staatsbürgerschaft erhalten?",
+      "answer": "Die Türkei bietet ein Investorenprogramm für die Staatsbürgerschaft bei Immobilienkäufen über einer staatlich festgelegten Schwelle an. Die Bedingungen können sich ändern — lesen Sie unseren Staatsbürgerschafts-Ratgeber und bestätigen Sie die aktuellen Regeln mit uns vor dem Kauf."
+    },
+    "areas": {
+      "question": "Welche Gebiete eignen sich am besten für einen Immobilienkauf in Alanya?",
+      "answer": "Beliebte Gebiete sind das Zentrum von Alanya, Kargıcak und Gazipaşa — je nach Budget und Lebensstil geeignet: das Zentrum für fußläufiges Stadtleben, Kargıcak für ruhigere Villen mit Meerblick, Gazipaşa für günstigere Neubauten nahe dem Flughafen. Vergleichen Sie Angebote nach Gebiet auf unserer Standorte-Seite."
+    },
+    "management": {
+      "question": "Bieten Sie Immobilienverwaltung für Mieteinnahmen an?",
+      "answer": "Ja — LOS ESTATE bietet Eigentümern in Alanya Full-Service-Immobilienverwaltung und Mietgarantie-Programme: Gästebuchungen, Reinigung und Instandhaltung, damit Sie Mieteinnahmen erzielen, ohne selbst vor Ort zu sein."
+    }
   }
 }

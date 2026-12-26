@@ -12,6 +12,7 @@ import { FeaturedListings } from "@/components/sections/FeaturedListings";
 import { PropertyManagementTeaser } from "@/components/sections/PropertyManagementTeaser";
 import { GuidesTeaser } from "@/components/sections/GuidesTeaser";
 import { Stats } from "@/components/sections/Stats";
+import { HomeFaq } from "@/components/sections/HomeFaq";
 import { CTA } from "@/components/sections/CTA";
 import { getPageAlternates } from "@/lib/seo";
 import type { Locale } from "@/i18n/routing";
@@ -45,6 +46,7 @@ export default async function HomePage({ params }: Props) {
       <AboutWhyChoose />
       <AboutClosing />
       <Stats />
+      <HomeFaq />
       <CTA />
     </>
   );

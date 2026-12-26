@@ -2407,5 +2407,33 @@
     "addToFavorites": "Dodaj do ulubionych",
     "removeFromFavorites": "Usuń z ulubionych",
     "navLabel": "Ulubione"
+  },
+  "homeFaq": {
+    "eyebrow": "FAQ",
+    "title": "Kupno nieruchomości w Alanyi — najczęściej zadawane pytania",
+    "foreigners": {
+      "question": "Czy cudzoziemcy mogą kupić nieruchomość w Alanyi, w Turcji?",
+      "answer": "Tak — obywatele większości krajów mogą nabyć nieruchomość na własność w Turcji, w tym w Alanyi. LOS ESTATE zajmuje się formalnościami i łączy Cię z prawnikiem, który potwierdzi uprawnienia dla Twojego obywatelstwa."
+    },
+    "prices": {
+      "question": "Ile kosztuje mieszkanie w Alanyi?",
+      "answer": "Ceny zależą od lokalizacji i typu nieruchomości — kawalerki i mieszkania 1+1 w BestHome i Kargıcak zaczynają się od różnych przedziałów budżetowych, a wille i hotele kosztują więcej. Przeglądaj nasze aktualne oferty z prawdziwymi cenami i zdjęciami lub napisz do nas na WhatsApp po opcje w Twoim budżecie."
+    },
+    "investment": {
+      "question": "Czy zakup nieruchomości w Alanyi to dobra inwestycja?",
+      "answer": "Alanya to jeden z najbardziej aktywnych rynków w Turcji dla zagranicznych nabywców, z dużym popytem na wynajem ze strony gości zimowych i letnich. Zwrot zależy od lokalizacji, typu nieruchomości i zarządzania — nasz zespół zarządzania nieruchomościami może oszacować spodziewany dochód z wynajmu dla konkretnej oferty."
+    },
+    "citizenship": {
+      "question": "Czy mogę otrzymać tureckie obywatelstwo, kupując nieruchomość?",
+      "answer": "Turcja oferuje program obywatelstwa za inwestycje przy zakupie nieruchomości powyżej progu ustalonego przez rząd. Warunki mogą się zmieniać, dlatego przeczytaj nasz przewodnik o obywatelstwie i potwierdź aktualne zasady z nami przed podjęciem decyzji o zakupie."
+    },
+    "areas": {
+      "question": "Jakie są najlepsze dzielnice do kupna nieruchomości w Alanyi?",
+      "answer": "Popularne lokalizacje to centrum Alanyi, Kargıcak i Gazipaşa — każda odpowiednia dla innego budżetu i stylu życia: centrum Alanyi dla miejskiego życia w zasięgu spaceru, Kargıcak dla spokojniejszych willi z widokiem na morze, Gazipaşa dla tańszych nowych inwestycji blisko lotniska. Sprawdź naszą stronę lokalizacji, aby porównać oferty według dzielnicy."
+    },
+    "management": {
+      "question": "Czy oferujecie zarządzanie nieruchomością w celu uzyskania dochodu z wynajmu?",
+      "answer": "Tak — LOS ESTATE oferuje kompleksowe zarządzanie nieruchomością i programy gwarantowanego najmu dla właścicieli w Alanyi, zajmując się rezerwacjami gości, sprzątaniem i konserwacją, abyś mógł uzyskiwać dochód z wynajmu bez mieszkania na miejscu."
+    }
   }
 }

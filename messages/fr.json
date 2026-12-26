@@ -2407,5 +2407,33 @@
     "addToFavorites": "Ajouter aux favoris",
     "removeFromFavorites": "Retirer des favoris",
     "navLabel": "Favoris"
+  },
+  "homeFaq": {
+    "eyebrow": "FAQ",
+    "title": "Acheter un bien à Alanya — Questions fréquentes",
+    "foreigners": {
+      "question": "Les étrangers peuvent-ils acheter un bien à Alanya, en Turquie ?",
+      "answer": "Oui — les ressortissants de la plupart des pays peuvent acquérir un bien en pleine propriété en Turquie, y compris à Alanya. LOS ESTATE s'occupe des démarches et vous met en relation avec un avocat pour confirmer votre éligibilité selon votre nationalité."
+    },
+    "prices": {
+      "question": "Combien coûte un appartement à Alanya ?",
+      "answer": "Les prix varient selon le quartier et le type de bien — les studios et appartements 1+1 à BestHome et Kargıcak démarrent à différents niveaux de budget, tandis que les villas et hôtels coûtent plus cher. Parcourez nos annonces actuelles avec prix et photos réels, ou écrivez-nous sur WhatsApp pour des options adaptées à votre budget."
+    },
+    "investment": {
+      "question": "Acheter un bien à Alanya est-il un bon investissement ?",
+      "answer": "Alanya est l'un des marchés les plus actifs de Turquie pour les acheteurs étrangers, avec une forte demande locative des visiteurs d'hiver et d'été. Le rendement dépend de l'emplacement, du type de bien et de la gestion — notre équipe de gestion locative peut estimer le revenu locatif attendu pour une annonce donnée."
+    },
+    "citizenship": {
+      "question": "Puis-je obtenir la citoyenneté turque en achetant un bien ?",
+      "answer": "La Turquie propose un programme de citoyenneté par investissement pour les achats immobiliers au-delà d'un seuil fixé par l'État. Les conditions peuvent changer, consultez donc notre guide sur la citoyenneté et confirmez les règles actuelles avec nous avant de vous engager."
+    },
+    "areas": {
+      "question": "Quels sont les meilleurs quartiers pour acheter à Alanya ?",
+      "answer": "Les quartiers prisés incluent le centre d'Alanya, Kargıcak et Gazipaşa, chacun adapté à un budget et un style de vie différents — le centre d'Alanya pour une vie urbaine à pied, Kargıcak pour des villas plus calmes avec vue mer, Gazipaşa pour des programmes neufs plus abordables près de l'aéroport. Consultez notre page des quartiers pour comparer les annonces par zone."
+    },
+    "management": {
+      "question": "Proposez-vous la gestion locative pour générer des revenus ?",
+      "answer": "Oui — LOS ESTATE propose une gestion locative clé en main et des programmes de loyer garanti pour les propriétaires à Alanya, en prenant en charge les réservations, le ménage et l'entretien afin que vous perceviez des revenus locatifs sans résider sur place."
+    }
   }
 }

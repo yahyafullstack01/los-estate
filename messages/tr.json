@@ -2407,5 +2407,33 @@
     "addToFavorites": "Favorilere ekle",
     "removeFromFavorites": "Favorilerden çıkar",
     "navLabel": "Favoriler"
+  },
+  "homeFaq": {
+    "eyebrow": "SSS",
+    "title": "Alanya'da Gayrimenkul Satın Almak — Sıkça Sorulan Sorular",
+    "foreigners": {
+      "question": "Yabancılar Alanya, Türkiye'de mülk satın alabilir mi?",
+      "answer": "Evet — çoğu ülke vatandaşı Türkiye'de, Alanya dahil, mülk edinebilir. LOS ESTATE evrak işlerini yürütür ve vatandaşlığınıza göre uygunluğu teyit etmesi için bir avukatla sizi buluşturur."
+    },
+    "prices": {
+      "question": "Alanya'da bir daire ne kadara mal olur?",
+      "answer": "Fiyatlar bölgeye ve mülk tipine göre değişir — BestHome ve Kargıcak'taki stüdyo ve 1+1 daireler farklı bütçe aralıklarından başlar, villalar ve oteller daha yüksektir. Güncel ilanlarımızı gerçek fiyat ve fotoğraflarla inceleyin veya bütçenize uygun seçenekler için WhatsApp'tan yazın."
+    },
+    "investment": {
+      "question": "Alanya'da mülk satın almak iyi bir yatırım mıdır?",
+      "answer": "Alanya, kış ve yaz ziyaretçilerinden gelen güçlü kiralama talebiyle Türkiye'nin yabancı alıcılar için en aktif pazarlarından biridir. Getiri konuma, mülk tipine ve yönetime bağlıdır — mülk yönetim ekibimiz belirli bir ilan için beklenen kira gelirini tahmin edebilir."
+    },
+    "citizenship": {
+      "question": "Mülk satın alarak Türk vatandaşlığı alabilir miyim?",
+      "answer": "Türkiye, devletin belirlediği eşiğin üzerindeki mülk alımlarında yatırım yoluyla vatandaşlık programı sunuyor. Koşullar değişebilir, bu yüzden satın almadan önce vatandaşlık rehberimizi okuyun ve güncel kuralları bizimle teyit edin."
+    },
+    "areas": {
+      "question": "Alanya'da mülk almak için en iyi bölgeler hangileri?",
+      "answer": "Popüler bölgeler arasında Alanya merkez, Kargıcak ve Gazipaşa bulunur; her biri farklı bütçe ve yaşam tarzına uygundur — yürüyerek ulaşılabilen şehir hayatı için Alanya merkez, daha sakin deniz manzaralı villalar için Kargıcak, havalimanına yakın daha uygun fiyatlı yeni projeler için Gazipaşa. Bölgeye göre ilanları karşılaştırmak için bölgeler sayfamıza bakın."
+    },
+    "management": {
+      "question": "Kira geliri için mülk yönetimi sunuyor musunuz?",
+      "answer": "Evet — LOS ESTATE, Alanya'daki mülk sahipleri için anahtar teslim mülk yönetimi ve garantili kira programları sunar; misafir rezervasyonları, temizlik ve bakımı üstlenerek yerinde yaşamadan kira geliri elde etmenizi sağlar."
+    }
   }
 }

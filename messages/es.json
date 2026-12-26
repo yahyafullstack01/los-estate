@@ -2407,5 +2407,33 @@
     "addToFavorites": "Guardar en favoritos",
     "removeFromFavorites": "Quitar de favoritos",
     "navLabel": "Favoritos"
+  },
+  "homeFaq": {
+    "eyebrow": "Preguntas frecuentes",
+    "title": "Comprar propiedad en Alanya — Preguntas frecuentes",
+    "foreigners": {
+      "question": "¿Pueden los extranjeros comprar propiedades en Alanya, Turquía?",
+      "answer": "Sí — los ciudadanos de la mayoría de los países pueden adquirir propiedades en pleno dominio en Turquía, incluida Alanya. LOS ESTATE gestiona el papeleo y te conecta con un abogado para confirmar tu elegibilidad según tu nacionalidad."
+    },
+    "prices": {
+      "question": "¿Cuánto cuesta un apartamento en Alanya?",
+      "answer": "Los precios varían según la zona y el tipo de propiedad — los estudios y apartamentos 1+1 en BestHome y Kargıcak parten de distintos rangos de presupuesto, mientras que las villas y hoteles cuestan más. Explora nuestras propiedades actuales con precios y fotos reales, o escríbenos por WhatsApp para opciones dentro de tu presupuesto."
+    },
+    "investment": {
+      "question": "¿Es buena inversión comprar una propiedad en Alanya?",
+      "answer": "Alanya es uno de los mercados más activos de Turquía para compradores extranjeros, con fuerte demanda de alquiler de visitantes de invierno y verano. El rendimiento depende de la ubicación, el tipo de propiedad y la gestión — nuestro equipo de gestión de propiedades puede estimar el ingreso de alquiler esperado para una propiedad concreta."
+    },
+    "citizenship": {
+      "question": "¿Puedo obtener la ciudadanía turca al comprar una propiedad?",
+      "answer": "Turquía ofrece un programa de ciudadanía por inversión para compras de propiedades por encima de un umbral fijado por el gobierno. Los requisitos pueden cambiar, así que lee nuestra guía de ciudadanía y confirma las reglas actuales con nosotros antes de comprometerte con la compra."
+    },
+    "areas": {
+      "question": "¿Cuáles son las mejores zonas para comprar propiedad en Alanya?",
+      "answer": "Las zonas más populares incluyen el centro de Alanya, Kargıcak y Gazipaşa, cada una adecuada para un presupuesto y estilo de vida distinto — el centro de Alanya para vida urbana a pie, Kargıcak para villas más tranquilas con vista al mar, Gazipaşa para nuevos desarrollos más asequibles cerca del aeropuerto. Consulta nuestra página de ubicaciones para comparar propiedades por zona."
+    },
+    "management": {
+      "question": "¿Ofrecen gestión de propiedades para generar ingresos por alquiler?",
+      "answer": "Sí — LOS ESTATE ofrece gestión integral de propiedades y programas de alquiler garantizado para propietarios en Alanya, encargándonos de las reservas de huéspedes, la limpieza y el mantenimiento para que obtengas ingresos por alquiler sin vivir en el lugar."
+    }
   }
 }

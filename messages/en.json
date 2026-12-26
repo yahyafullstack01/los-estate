@@ -2407,5 +2407,33 @@
     "addToFavorites": "Save to favorites",
     "removeFromFavorites": "Remove from favorites",
     "navLabel": "Favorites"
+  },
+  "homeFaq": {
+    "eyebrow": "FAQ",
+    "title": "Buying Property in Alanya — Frequently Asked Questions",
+    "foreigners": {
+      "question": "Can foreigners buy property in Alanya, Turkey?",
+      "answer": "Yes — foreign nationals from most countries can buy freehold property in Turkey, including Alanya. LOS ESTATE handles the paperwork and connects you with a lawyer to confirm eligibility for your nationality."
+    },
+    "prices": {
+      "question": "How much does an apartment cost in Alanya?",
+      "answer": "Prices vary by area and property type — studio and 1+1 apartments in BestHome and Kargıcak start at different budget tiers, while villas and hotels run higher. Browse our current listings for real prices and photos, or message us on WhatsApp for options in your budget."
+    },
+    "investment": {
+      "question": "Is buying property in Alanya a good investment?",
+      "answer": "Alanya is one of Turkey's most active markets for foreign buyers, with strong rental demand from winter and summer visitors. Returns depend on location, property type and management — our property management team can estimate expected rental income for a specific listing."
+    },
+    "citizenship": {
+      "question": "Can I get Turkish citizenship by buying property?",
+      "answer": "Turkey offers a citizenship-by-investment program for property purchases above a government-set threshold. Requirements can change, so read our citizenship guide and confirm current rules with us before committing to a purchase."
+    },
+    "areas": {
+      "question": "What are the best areas to buy property in Alanya?",
+      "answer": "Popular areas include Alanya center, Kargıcak and Gazipaşa, each suited to a different budget and lifestyle — central Alanya for walkable city life, Kargıcak for quieter sea-view villas, Gazipaşa for more affordable new developments near the airport. See our locations page to compare listings by area."
+    },
+    "management": {
+      "question": "Do you offer property management for rental income?",
+      "answer": "Yes — LOS ESTATE offers turnkey property management and guaranteed rental programs for owners in Alanya, handling guest bookings, cleaning and maintenance so you can earn rental income without living on-site."
+    }
   }
 }
